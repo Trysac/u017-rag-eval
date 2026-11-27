@@ -1,7 +1,6 @@
 # rag-eval
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-rag-eval)](https://pypi.org/project/trysac-rag-eval/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-rag-eval)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u017-rag-eval/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u017-rag-eval/actions/workflows/ci.yml)
 
 Offline evaluation of a RAG system from golden and results JSONL files: recall@k, precision@k, MRR, nDCG@k and SQuAD v1.1 style answer metrics, with CI thresholds. No LLM is called.
@@ -12,10 +11,12 @@ RAG changes such as a new chunker or embedding model often ship on intuition bec
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-rag-eval
+pip install "git+https://github.com/Trysac/u017-rag-eval"
 # or
-uv add trysac-rag-eval
+uv add "git+https://github.com/Trysac/u017-rag-eval"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
