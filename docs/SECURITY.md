@@ -16,7 +16,7 @@ Not defended:
 
 - **Resource use within the limits**: a file of 100_000 lines of 1 MiB each is accepted and parsed in memory; the library does not stream or cap total size.
 - **Untrusted paths**: the CLI opens whatever path it is given.
-- **Supply chain**: a compromised dependency of the build or CI tooling. Mitigation: no runtime dependencies, Dependabot weekly updates, actions pinned to major versions, minimal workflow permissions.
+- **Supply chain**: a compromised dependency of the build or CI tooling. Mitigation: no runtime dependencies, actions pinned to major versions, minimal workflow permissions.
 - **Leaked secrets**: gitleaks runs in CI; `.env` files are git-ignored.
 
 ## Publishing
